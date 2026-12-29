@@ -9,6 +9,7 @@ Features:
 * Added SpringBoard as the window manager on iOS, with its version read from `SpringBoard.app/Info.plist`. (DisplayServer / WM, iOS)
 * Added iGhostVT terminal detection on iOS: pretty name, version from the app bundle's `Info.plist`, and terminal font family/size from its Ghostty preferences. (Terminal / TerminalFont, iOS)
 * Added `kitty-stream` logo type, which streams the image file to the terminal using the Kitty graphics protocol without decoding it. (Logo)
+* Added Buildroot logo.
 * Added CPU and GPU temperature detection from Apple Silicon SMC hwmon sensors for Aurora Linux. (CPU / GPU, Linux)
 * Added detection of loaded Tiny Core Linux extensions. (#1203, Packages, Linux)
 * Added Apple M6 support for Aurora Linux. (CPU / GPU, Linux)

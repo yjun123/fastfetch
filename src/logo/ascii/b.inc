@@ -214,6 +214,21 @@ static const FFlogo B[] = {
         .colorTitle = FF_COLOR_FG_DEFAULT,
     },
     #endif
+    #ifdef FASTFETCH_DATATEXT_LOGO_BUILDROOT
+    // Buildroot
+    {
+        .names = { "Buildroot" },
+        .lines = FASTFETCH_DATATEXT_LOGO_BUILDROOT,
+        .colors = {
+            FF_COLOR_FG_256 "220",
+            FF_COLOR_FG_256 "226",
+            FF_COLOR_FG_256 "178",
+            FF_COLOR_FG_256 "136",
+        },
+        .colorKeys = FF_COLOR_FG_256 "220",
+        .colorTitle = FF_COLOR_FG_256 "220",
+    },
+    #endif
     #ifdef FASTFETCH_DATATEXT_LOGO_BUNSENLABS
     // BunsenLabs
     {
