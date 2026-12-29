@@ -220,13 +220,14 @@ static const FFlogo B[] = {
         .names = { "Buildroot" },
         .lines = FASTFETCH_DATATEXT_LOGO_BUILDROOT,
         .colors = {
+            FF_COLOR_FG_256 "214",
             FF_COLOR_FG_256 "220",
             FF_COLOR_FG_256 "226",
-            FF_COLOR_FG_256 "178",
-            FF_COLOR_FG_256 "136",
+            FF_COLOR_FG_256 "172",
+            FF_COLOR_FG_256 "130",
         },
-        .colorKeys = FF_COLOR_FG_256 "220",
-        .colorTitle = FF_COLOR_FG_256 "220",
+        .colorKeys = FF_COLOR_FG_256 "214",
+        .colorTitle = FF_COLOR_FG_256 "214",
     },
     #endif
     #ifdef FASTFETCH_DATATEXT_LOGO_BUNSENLABS
