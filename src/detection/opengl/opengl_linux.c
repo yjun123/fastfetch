@@ -17,17 +17,15 @@
 
 #if defined(FF_HAVE_EGL) || defined(FF_HAVE_GLX)
     #define FF_HAVE_GL 1
+#endif
 
+#ifdef FF_HAVE_GLX
     #include "common/library.h"
 
     #include <GL/gl.h>
+    #include <GL/glx.h>
 
 void ffOpenGLHandleResult(FFOpenGLResult* result, typeof(&glGetString) ffglGetString);
-
-#endif // FF_HAVE_GL
-
-#ifdef FF_HAVE_GLX
-    #include <GL/glx.h>
 
 typedef struct GLXData {
     FF_LIBRARY_SYMBOL(glGetString)

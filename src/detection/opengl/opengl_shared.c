@@ -8,6 +8,8 @@
 #elif __has_include(<OpenGL/gl.h>) // macOS; iOS and tvOS only have OpenGL ES
     #define GL_SILENCE_DEPRECATION 1
     #include <OpenGL/gl.h>
+#elif (defined(FF_HAVE_EGL) || __has_include(<EGL/egl.h>)) && __has_include(<GLES2/gl2.h>)
+    #include <GLES2/gl2.h>
 #else
     #define FF_HAVE_NO_GL 1
 #endif
